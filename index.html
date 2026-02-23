@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <style>
+        /* Style du conteneur pour centrer le contenu */
+.redirect-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+    color: #333;
+}
+
+
+h1 {
+    font-size: 1.2rem;
+    font-weight: normal;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #0056b3;
+    border-bottom: 2px solid #0056b3;
+}
+
+.loader {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #007bff;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+    </style>
+    <div class="redirect-container">
+      <div class="loader"></div>
+      <p>Redirection en cours...</p>
+      <h1>
+        Si vous n'êtes pas redirigé, <a href="https://www.karde.me/tim-fromentin">cliquez ici</a>.
+      </h1>
+    </div>
+    <script>
+      setTimeout(() => {
+        window.location.replace("https://www.karde.me/tim-fromentin");
+      }, 5000);
+    </script>
+  </body>
+</html>
